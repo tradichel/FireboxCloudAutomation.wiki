@@ -22,7 +22,7 @@ Here's what the code creates:
 
 * [Elastic IP Address](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html) for our Firebox Cloud. The IP address can be detached and re-attached to different EC2 Instances (AWS virtual machines).
 
-* [Public and Private Elastic Network Interfaces for our Firebox Cloud] (http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html) The public ENI is associated with our public subnet, the private ENI is associated with the private subnet.
+* [Public and Private Elastic Network Interfaces for our Firebox Cloud](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html) The public ENI is associated with our public subnet, the private ENI is associated with the private subnet.
 
 * [Firebox Cloud](https://www.watchguard.com/wgrd-products/virtual-and-cloud/firebox-cloud?utm_source=teriradichel&utm_medium=Twitter&utm_campaign=tweety) - Pay as you go AMI by default, but you can change this to the BYOL (bring your own license) option if you have a license. The instance size is T2.micro by default. You can change this to C4.large and up also if you want. The two ENIs are associated with the Firebox Cloud and the Elastic IP address.
 
