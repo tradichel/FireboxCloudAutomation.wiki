@@ -16,7 +16,7 @@ Here's what the code creates:
 
 * [Internet Gateway](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) to allow Internet traffic to and from the Firebox Cloud
 
-* [Subnets] (http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Subnets.html) - A private subnet for ec2 hosts not directly accessible from Internet, a public subnet for the Firebox Cloud, a management subnet for management resources that can access the Firebox CLI.
+* [Subnets](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Subnets.html) - A private subnet for ec2 hosts not directly accessible from Internet, a public subnet for the Firebox Cloud, a management subnet for management resources that can access the Firebox CLI.
 
 * [Security Groups](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html) for the Firebox Cloud and Management Host/Lambda. Separate security groups can be created for private hosts.
 
