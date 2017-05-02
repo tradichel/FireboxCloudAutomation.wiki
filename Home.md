@@ -20,15 +20,15 @@ Here's what the code creates:
 
 * [Internet Gateway](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Internet_Gateway.html) to allow Internet traffic to and from the Firebox Cloud
 
-* [Subnets](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Subnets.html) - A private subnet for ec2 hosts not directly accessible from Internet, a public subnet for the Firebox Cloud, a management subnet for management resources that can access the Firebox CLI.
+* [Subnets](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Subnets.html) - A private subnet for AWS resources not directly accessible from Internet, a public subnet for the Firebox Cloud, a management subnet for management resources that can access the Firebox CLI.
 
 * [Security Groups](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html) for the Firebox Cloud and Management Host/Lambda. Separate security groups can be created for private hosts.
 
-* [Elastic IP Address](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html) for our Firebox Cloud. The IP address can be detached and re-attached to different EC2 Instances (AWS virtual machines).
+* [Elastic IP Address](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html) for our Firebox Cloud. The IP address can be detached and re-attached to different [EC2 Instances (AWS virtual machines)](https://aws.amazon.com/ec2/).
 
 * [Public and Private Elastic Network Interfaces for our Firebox Cloud](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html) The public ENI is associated with our public subnet, the private ENI is associated with the private subnet.
 
-* [Firebox Cloud](https://www.watchguard.com/wgrd-products/virtual-and-cloud/firebox-cloud?utm_source=teriradichel&utm_medium=Twitter&utm_campaign=tweety) - Pay as you go AMI by default, but you can change this to the BYOL (bring your own license) option if you have a license. The instance size is T2.micro by default. You can change this to C4.large and up also if you want. The two ENIs are associated with the Firebox Cloud and the Elastic IP address.
+* [Firebox Cloud](https://www.watchguard.com/wgrd-products/virtual-and-cloud/firebox-cloud?utm_source=teriradichel&utm_medium=Twitter&utm_campaign=tweety) - Pay as you go [AMI](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html) by default, but you can change this to the BYOL (bring your own license) option if you have a license. The instance size is T2.micro by default. You can change this to C4.large and up also if you want. The two ENIs are associated with the Firebox Cloud and the Elastic IP address.
 
 * [NAT route](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Scenario2.html) - basically we have to add our Firebox Instance ID into the VPC route table so traffic will flow through it as explained in the linked document. This is one of multiple ways to deploy a Firebox on AWS.
 
