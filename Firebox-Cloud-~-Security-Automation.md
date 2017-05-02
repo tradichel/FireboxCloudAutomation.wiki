@@ -1,6 +1,8 @@
-Welcome to the FireboxCloudAutomation wiki!
+Welcome to the FireboxCloudAutomation wiki! 
 
 Note, this repo is a work in progress.
+
+What's the point? [Security Automation](https://www.secplicity.org/2017/04/21/how-can-automation-improve-security/) helps prevent security problems caused by human error. This is an automated deployment of a FireboxCloud in an AWS account. The goal is to develop a secure way to manage security appliances on AWS. This same code could be modified to deploy any type of security appliance, application or system. This code is written in bash specifically for people who are comfortable using bash to get an idea how to create automated deployments on AWS. Check out all the [AWS tools](https://aws.amazon.com/tools/) that support many different programming languages.
 
 Files:
 
