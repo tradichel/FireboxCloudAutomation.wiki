@@ -6,11 +6,11 @@ What's the point? [Security Automation](https://www.secplicity.org/2017/04/21/ho
 
 Files:
 
-* run.sh - runs the code with one of three parameters: create, update, delete
+* [run.sh](https://github.com/tradichel/FireboxCloudAutomation/blob/master/code/run.sh) - runs the code with one of three parameters: create, update, delete
 
-* /execute directory has the code that executes the [CloudFormation](https://aws.amazon.com/cloudformation/) templates
+* [/execute](https://github.com/tradichel/FireboxCloudAutomation/tree/master/code/execute) directory has the code that executes the [CloudFormation](https://aws.amazon.com/cloudformation/) templates
 
-* /resources directory has the CloudFormation templates
+* [/resources](https://github.com/tradichel/FireboxCloudAutomation/tree/master/code/resources) directory has the CloudFormation templates or in other words the data that describes what will be deployed.
 
 Here's what the code creates:
 
